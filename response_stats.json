@@ -1,0 +1,56 @@
+[
+  {
+    "model_name": "GitHub Copilot",
+    "question": "如何创建一个Python函数？",
+    "start_time": 1755604056.334924,
+    "end_time": 1755604057.540084,
+    "response_time_ms": 1205.1599025726318,
+    "timestamp": "2025-08-19T19:47:37.540184",
+    "session_id": "22251060-b375-42f4-ab53-b3cf5cc3c8a6"
+  },
+  {
+    "model_name": "Claude-3",
+    "question": "如何创建一个Python函数？",
+    "start_time": 1755604058.04674,
+    "end_time": 1755604058.850407,
+    "response_time_ms": 803.6668300628662,
+    "timestamp": "2025-08-19T19:47:38.850425",
+    "session_id": "85ed3f99-3287-4b9f-ab5b-a05ede1f2948"
+  },
+  {
+    "model_name": "GPT-4",
+    "question": "如何创建一个Python函数？",
+    "start_time": 1755604059.357748,
+    "end_time": 1755604060.861443,
+    "response_time_ms": 1503.695011138916,
+    "timestamp": "2025-08-19T19:47:40.861478",
+    "session_id": "9308a9f0-f47d-42a8-a564-50b40c883a7e"
+  },
+  {
+    "model_name": "GitHub Copilot",
+    "question": "解释Python装饰器的工作原理",
+    "start_time": 1755604061.368275,
+    "end_time": 1755604063.468798,
+    "response_time_ms": 2100.522994995117,
+    "timestamp": "2025-08-19T19:47:43.468839",
+    "session_id": "edbc1fa8-c87f-456c-8151-d9208e414b33"
+  },
+  {
+    "model_name": "Claude-3",
+    "question": "解释Python装饰器的工作原理",
+    "start_time": 1755604063.972872,
+    "end_time": 1755604065.2747,
+    "response_time_ms": 1301.8279075622559,
+    "timestamp": "2025-08-19T19:47:45.274722",
+    "session_id": "f41ab2d7-409c-489d-838e-f2c6d2f8e6e1"
+  },
+  {
+    "model_name": "GPT-4",
+    "question": "解释Python装饰器的工作原理",
+    "start_time": 1755604065.779097,
+    "end_time": 1755604067.584276,
+    "response_time_ms": 1805.1788806915283,
+    "timestamp": "2025-08-19T19:47:47.584328",
+    "session_id": "cdde4f4d-77a1-4d85-9afa-026a55ee59d9"
+  }
+]

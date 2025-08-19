@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "myMCP": {
+      "type": "stdio",
+      "command": "/Users/tao/Documents/file/python/study/venv/bin/python",
+      "args": ["server.py"]
+    }
+  }
+}
